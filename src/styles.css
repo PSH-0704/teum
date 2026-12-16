@@ -1,0 +1,18 @@
+:root{--bg:#eef4f3;--card:#fff;--ink:#16323a;--main:#1f6f78;--sun:#ffd23f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Gowun Dodum',sans-serif;line-height:1.6}
+.wrap{max-width:760px;margin:auto;padding:20px}
+header,nav{display:flex;gap:16px;align-items:center;justify-content:space-between}
+a{color:var(--main)}
+nav a.active{color:var(--ink);box-shadow:0 3px var(--sun)}
+.logo{font-size:2rem;text-decoration:none}
+h1{font-size:clamp(1.6rem,6vw,2.6rem)}
+fieldset{border:0;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;padding:6px 16px;border:2px solid var(--main);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--sun);border-color:var(--sun)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border-radius:12px;padding:16px}
+.bar{height:8px;border-radius:8px;background:var(--sun)}
+.status{text-align:center;padding:48px 0}
+.step{display:block;padding:10px 0}
